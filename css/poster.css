@@ -156,7 +156,7 @@
 }
 .salute-name {
   font-family: var(--font-display); font-weight: 700; font-size: 38px;
-  text-transform: uppercase; letter-spacing: 5%;
+  text-transform: uppercase; letter-spacing: 0.03em;
 }
 
 .poster__welcome-join {
@@ -168,7 +168,7 @@
 }
 .poster__welcome-join strong {
   font-family: var(--font-display); font-weight: 700; font-size: 24px;
-  text-transform: uppercase; letter-spacing: 5%;
+  text-transform: uppercase; letter-spacing: 0.025em;
 }
 
 .poster__wishes {
@@ -185,7 +185,7 @@
 .poster__wish-org {
   margin: 4px 0 0!important;
   font-family: var(--font-display); font-weight: 700; font-size: 28px; line-height: 1.2;
-  text-transform: uppercase; letter-spacing: 10%;
+  text-transform: uppercase; letter-spacing: 0.03em;
   color: var(--brand-ink, #103D54);
 }
 
