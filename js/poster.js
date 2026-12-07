@@ -21,9 +21,11 @@ export function applyBrand(company) {
   if (fontFamily) {
     root.setProperty('--poster-font', `"${fontFamily}", var(--font)`);
     root.setProperty('--poster-display', `"${fontFamily}", var(--font-display)`);
+    document.documentElement.dataset.customFont = 'true';
   } else {
     root.removeProperty('--poster-font');
     root.removeProperty('--poster-display');
+    delete document.documentElement.dataset.customFont;
   }
 }
 

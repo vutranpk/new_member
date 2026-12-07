@@ -202,3 +202,34 @@
 /* ---- Ô chưa nhập: chỉ hiện ở bản xem trước, không có trong file xuất ---- */
 .is-placeholder { color: color-mix(in srgb, var(--brand-ink) 30%, transparent) !important; }
 .poster.is-exporting .preview-only { display: none !important; }
+
+/* ---- Tinh chỉnh cho font viết tay (SVN-KG Ten Thousand Reasons) ---- */
+[data-custom-font="true"] .poster {
+  font-synthesis: weight;
+  letter-spacing: 0.025em;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.25px currentColor;
+}
+[data-custom-font="true"] .poster__title,
+[data-custom-font="true"] .detail-value--highlight,
+[data-custom-font="true"] .salute-name,
+[data-custom-font="true"] .poster__welcome-join strong,
+[data-custom-font="true"] .poster__wish-org {
+  letter-spacing: 0.045em;
+  -webkit-text-stroke: 0.45px currentColor;
+}
+[data-custom-font="true"] .poster__kicker {
+  letter-spacing: 0.06em;
+  -webkit-text-stroke: 0.3px currentColor;
+}
+[data-custom-font="true"] .detail-label {
+  letter-spacing: 0.07em;
+}
+[data-custom-font="true"] .detail-value {
+  letter-spacing: 0.025em;
+  -webkit-text-stroke: 0.3px currentColor;
+}
+[data-custom-font="true"] .poster__site-bar {
+  letter-spacing: 0.07em;
+  -webkit-text-stroke: 0.35px currentColor;
+}

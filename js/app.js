@@ -1,6 +1,6 @@
 // Welcome Studio — điều phối giao diện
-import { loadCompanies } from './data.js?v=3.9';
-import { applyBrand, setLogo, renderPoster, fitName, defaultMessages, createPhotoController } from './poster.js?v=3.9';
+import { loadCompanies } from './data.js?v=3.10';
+import { applyBrand, setLogo, renderPoster, fitName, defaultMessages, createPhotoController } from './poster.js?v=3.10';
 import { exportPoster } from './export.js';
 import { slugify, formatPhone, titleCaseVi, escapeHtml, formatHtmlBreaks } from './utils.js';
 import { motion } from './motion.js';
