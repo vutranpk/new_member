@@ -206,31 +206,37 @@
 /* ---- Tinh chỉnh cho font viết tay (SVN-KG Ten Thousand Reasons) ---- */
 [data-custom-font="true"] .poster {
   font-synthesis: weight;
+  font-weight: 700;
   letter-spacing: 0.055em;
   word-spacing: 0.16em;
-  paint-order: stroke fill;
-  -webkit-text-stroke: 0.55px currentColor;
 }
-[data-custom-font="true"] .poster p,
-[data-custom-font="true"] .poster span,
-[data-custom-font="true"] .poster strong,
-[data-custom-font="true"] .poster em {
-  paint-order: stroke fill;
-  -webkit-text-stroke: 0.55px currentColor;
+[data-custom-font="true"] .poster__announce-vi,
+[data-custom-font="true"] .poster__announce-en,
+[data-custom-font="true"] .poster__wish-vi,
+[data-custom-font="true"] .poster__wish-en,
+[data-custom-font="true"] .poster__welcome-join,
+[data-custom-font="true"] .salute-prefix,
+[data-custom-font="true"] .detail-label,
+[data-custom-font="true"] .detail-value,
+[data-custom-font="true"] .detail-label em,
+[data-custom-font="true"] .detail-value em,
+[data-custom-font="true"] .salute-prefix em,
+[data-custom-font="true"] .poster__welcome-join em {
+  font-weight: 700;
 }
 [data-custom-font="true"] .poster__title,
 [data-custom-font="true"] .detail-value--highlight,
 [data-custom-font="true"] .salute-name,
 [data-custom-font="true"] .poster__welcome-join strong,
 [data-custom-font="true"] .poster__wish-org {
+  font-weight: 700;
   letter-spacing: 0.06em;
   word-spacing: 0.18em;
-  -webkit-text-stroke: 1.1px currentColor;
 }
 [data-custom-font="true"] .poster__kicker {
+  font-weight: 700;
   letter-spacing: 0.08em;
   word-spacing: 0.18em;
-  -webkit-text-stroke: 0.75px currentColor;
 }
 [data-custom-font="true"] .poster__profile {
   gap: 22px;
@@ -252,7 +258,7 @@
   font-size: 22px;
 }
 [data-custom-font="true"] .poster__site-bar {
+  font-weight: 700;
   letter-spacing: 0.08em;
   word-spacing: 0.18em;
-  -webkit-text-stroke: 0.8px currentColor;
 }
