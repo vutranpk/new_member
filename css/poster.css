@@ -206,30 +206,42 @@
 /* ---- Tinh chỉnh cho font viết tay (SVN-KG Ten Thousand Reasons) ---- */
 [data-custom-font="true"] .poster {
   font-synthesis: weight;
-  letter-spacing: 0.025em;
+  letter-spacing: 0.055em;
+  word-spacing: 0.16em;
   paint-order: stroke fill;
-  -webkit-text-stroke: 0.25px currentColor;
+  -webkit-text-stroke: 0.55px currentColor;
+}
+[data-custom-font="true"] .poster p,
+[data-custom-font="true"] .poster span,
+[data-custom-font="true"] .poster strong,
+[data-custom-font="true"] .poster em {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.55px currentColor;
 }
 [data-custom-font="true"] .poster__title,
 [data-custom-font="true"] .detail-value--highlight,
 [data-custom-font="true"] .salute-name,
 [data-custom-font="true"] .poster__welcome-join strong,
 [data-custom-font="true"] .poster__wish-org {
-  letter-spacing: 0.045em;
-  -webkit-text-stroke: 0.45px currentColor;
+  letter-spacing: 0.06em;
+  word-spacing: 0.18em;
+  -webkit-text-stroke: 1.1px currentColor;
 }
 [data-custom-font="true"] .poster__kicker {
-  letter-spacing: 0.06em;
-  -webkit-text-stroke: 0.3px currentColor;
+  letter-spacing: 0.08em;
+  word-spacing: 0.18em;
+  -webkit-text-stroke: 0.75px currentColor;
 }
 [data-custom-font="true"] .detail-label {
-  letter-spacing: 0.07em;
+  letter-spacing: 0.055em;
+  word-spacing: 0.16em;
 }
 [data-custom-font="true"] .detail-value {
-  letter-spacing: 0.025em;
-  -webkit-text-stroke: 0.3px currentColor;
+  letter-spacing: 0.055em;
+  word-spacing: 0.16em;
 }
 [data-custom-font="true"] .poster__site-bar {
-  letter-spacing: 0.07em;
-  -webkit-text-stroke: 0.35px currentColor;
+  letter-spacing: 0.08em;
+  word-spacing: 0.18em;
+  -webkit-text-stroke: 0.8px currentColor;
 }
