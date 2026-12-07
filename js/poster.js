@@ -16,6 +16,15 @@ export function applyBrand(company) {
   root.setProperty('--brand-accent', company.accent);
   root.setProperty('--brand-primary-text', primaryText);
   root.setProperty('--brand-accent-strong', accentStrong);
+
+  const fontFamily = company.font || (company.id === 'pscorp' ? 'SVN-KG Ten Thousand Reasons' : '');
+  if (fontFamily) {
+    root.setProperty('--poster-font', `"${fontFamily}", var(--font)`);
+    root.setProperty('--poster-display', `"${fontFamily}", var(--font-display)`);
+  } else {
+    root.removeProperty('--poster-font');
+    root.removeProperty('--poster-display');
+  }
 }
 
 /* ---------------------------------------------------------------------------

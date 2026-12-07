@@ -60,6 +60,7 @@ function normalize(row) {
     footer: get('footer'),
     announceVi: get('announce_vi'),
     announceEn: get('announce_en'),
+    font: get('font'),
   };
 }
 

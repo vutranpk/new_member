@@ -14,7 +14,7 @@
   overflow: hidden;
   background: #FFFFFF;
   color: var(--brand-ink, #103D54);
-  font-family: var(--font);
+  font-family: var(--poster-font, var(--font));
   font-synthesis: none;
   line-height: 1.35;
   text-rendering: geometricPrecision;
@@ -52,28 +52,28 @@
   max-height: 146px;width: auto; height: auto; object-fit: contain;
 }
 .poster__logo-text {
-  font-family: var(--font-display); font-weight: 700; font-size: 32px; line-height: 1;
+  font-family: var(--poster-display, var(--font-display)); font-weight: 700; font-size: 32px; line-height: 1;
   text-transform: uppercase; letter-spacing: .02em; color: var(--brand-ink); max-width: 480px;
 }
 .poster__title {
   margin: 0;
-  font-family: var(--font-display); font-weight: 700; font-size: 42px; line-height: 1.1;
+  font-family: var(--poster-display, var(--font-display)); font-weight: 700; font-size: 42px; line-height: 1.1;
   text-transform: uppercase; letter-spacing: .025em;
   color: var(--brand-primary, #0099D8);
 }
 .poster__kicker {
   margin: 4px 0 10px;
-  font-family: var(--font); font-weight: 700; font-style: italic; font-size: 24px; line-height: 1.2;
+  font-family: var(--poster-font, var(--font)); font-weight: 700; font-style: italic; font-size: 24px; line-height: 1.2;
   letter-spacing: .04em; text-transform: uppercase;
   color: var(--brand-primary, #0099D8);
 }
 .poster__announce-vi {
-  font-family: var(--font); font-weight: 500; font-size: 18.5px; margin-top: 12px !important; line-height: 1.35;
+  font-family: var(--poster-font, var(--font)); font-weight: 500; font-size: 18.5px; margin-top: 12px !important; line-height: 1.35;
   color: var(--brand-ink, #103D54); max-width: 580px;
 }
 .poster__announce-en {
   margin-top: 3px;
-  font-family: var(--font); font-weight: 400; font-style: italic; font-size: 15px; line-height: 1.35;
+  font-family: var(--poster-font, var(--font)); font-weight: 400; font-style: italic; font-size: 15px; line-height: 1.35;
   color: var(--brand-ink, #103D54); max-width: 600px;
 }
 
@@ -127,7 +127,7 @@
   font-style: italic; font-weight: 400;
 }
 .detail-value--highlight {
-  font-family: var(--font-display); font-weight: 700; font-size: 24px; line-height: 1;
+  font-family: var(--poster-display, var(--font-display)); font-weight: 700; font-size: 24px; line-height: 1;
   text-transform: uppercase; letter-spacing: .02em;
   color: var(--brand-primary, #0099D8);
 }
@@ -155,7 +155,7 @@
   font-style: italic; font-weight: 400;
 }
 .salute-name {
-  font-family: var(--font-display); font-weight: 700; font-size: 38px;
+  font-family: var(--poster-display, var(--font-display)); font-weight: 700; font-size: 38px;
   text-transform: uppercase; letter-spacing: 0.03em;
 }
 
@@ -167,7 +167,7 @@
   font-style: italic; font-weight: 400;
 }
 .poster__welcome-join strong {
-  font-family: var(--font-display); font-weight: 700; font-size: 24px;
+  font-family: var(--poster-display, var(--font-display)); font-weight: 700; font-size: 24px;
   text-transform: uppercase; letter-spacing: 0.025em;
 }
 
@@ -184,7 +184,7 @@
 }
 .poster__wish-org {
   margin: 4px 0 0!important;
-  font-family: var(--font-display); font-weight: 700; font-size: 28px; line-height: 1.2;
+  font-family: var(--poster-display, var(--font-display)); font-weight: 700; font-size: 28px; line-height: 1.2;
   text-transform: uppercase; letter-spacing: 0.03em;
   color: var(--brand-ink, #103D54);
 }
@@ -193,8 +193,9 @@
 .poster__site-bar {
   position: absolute; left: 0; right: 0; bottom: 0; height: 38px;
   display: flex; align-items: center; justify-content: center;
-  color: #FFFFFF; font-family: var(--font-display); font-weight: 600;
+  color: #FFFFFF; font-family: var(--poster-display, var(--font-display)); font-weight: 600;
   font-size: 24px; letter-spacing: 10%; text-transform: uppercase;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.72);
   z-index: 5;
 }
 

@@ -1,6 +1,6 @@
 // Welcome Studio — điều phối giao diện
-import { loadCompanies } from './data.js';
-import { applyBrand, setLogo, renderPoster, fitName, defaultMessages, createPhotoController } from './poster.js?v=3.8';
+import { loadCompanies } from './data.js?v=3.9';
+import { applyBrand, setLogo, renderPoster, fitName, defaultMessages, createPhotoController } from './poster.js?v=3.9';
 import { exportPoster } from './export.js';
 import { slugify, formatPhone, titleCaseVi, escapeHtml, formatHtmlBreaks } from './utils.js';
 import { motion } from './motion.js';
@@ -42,7 +42,10 @@ async function init() {
   bindStudio();
   loadWelcomeArt();
 
-  document.fonts.ready.then(() => {
+  Promise.all([
+    document.fonts.ready,
+    document.fonts.load('1em "SVN-KG Ten Thousand Reasons"').catch(() => {}),
+  ]).then(() => {
     state.fontsReady = true;
     updateExportButtons();
     if (state.company) refresh();
