@@ -232,13 +232,24 @@
   word-spacing: 0.18em;
   -webkit-text-stroke: 0.75px currentColor;
 }
+[data-custom-font="true"] .poster__profile {
+  gap: 22px;
+}
+[data-custom-font="true"] .poster__detail-row {
+  grid-template-columns: 222px 1fr;
+  gap: 10px;
+  font-size: 15px;
+}
 [data-custom-font="true"] .detail-label {
-  letter-spacing: 0.055em;
-  word-spacing: 0.16em;
+  letter-spacing: 0.03em;
+  word-spacing: 0.1em;
 }
 [data-custom-font="true"] .detail-value {
-  letter-spacing: 0.055em;
-  word-spacing: 0.16em;
+  letter-spacing: 0.035em;
+  word-spacing: 0.12em;
+}
+[data-custom-font="true"] .detail-value--highlight {
+  font-size: 22px;
 }
 [data-custom-font="true"] .poster__site-bar {
   letter-spacing: 0.08em;
